@@ -1,7 +1,10 @@
 import { existsSync } from "node:fs";
 import { defineConfig } from "drizzle-kit";
 
-if (existsSync(".env.local")) process.loadEnvFile(".env.local");
+// Same order as Next.js: a value in .env.local wins over .env.
+for (const file of [".env.local", ".env"]) {
+  if (existsSync(file)) process.loadEnvFile(file);
+}
 
 export default defineConfig({
   dialect: "postgresql",
