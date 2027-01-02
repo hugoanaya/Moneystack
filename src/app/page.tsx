@@ -5,7 +5,7 @@ import { listCategories, listExpenses } from "@/db/queries";
 
 export default function Page() {
   return (
-    <main className="mx-auto flex max-w-[720px] flex-col gap-14 px-5 pt-7 pb-16">
+    <main className="mx-auto flex w-full max-w-[720px] flex-col gap-14 px-5 pt-7 pb-16">
       <div className="text-[17px] font-bold">Moneystack</div>
       <Suspense>
         <LoadedTracker />
