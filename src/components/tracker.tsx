@@ -143,7 +143,14 @@ function ExpenseForm({ categories, today }: { categories: Category[]; today: str
         </div>
       </div>
 
-      <CategoryPicker categories={categories} selected={categoryId} onSelect={setPickedCategory} />
+      <CategoryPicker
+        categories={categories}
+        selected={categoryId}
+        onSelect={(id) => {
+          setPickedCategory(id);
+          setError("");
+        }}
+      />
 
       <div className="flex flex-wrap items-center justify-between gap-4">
         <input
