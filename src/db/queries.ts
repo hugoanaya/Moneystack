@@ -16,6 +16,7 @@ export function listExpenses() {
       id: expenses.id,
       amountCents: expenses.amountCents,
       description: expenses.description,
+      categoryId: expenses.categoryId,
       category: categories.name,
       spentOn: expenses.spentOn,
     })

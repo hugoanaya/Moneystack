@@ -18,7 +18,7 @@ The `production` branch in Neon holds your real data. To try something out on a 
 
 ## Before you put it online
 
-The app has no sign-in. Anyone who can open its address can read and add expenses, so put it behind access protection before you deploy it.
+The app has no sign-in. Anyone who can open its address can read, add, change and delete expenses, so put it behind access protection before you deploy it.
 
 ## Scripts
 
