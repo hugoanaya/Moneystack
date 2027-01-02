@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { formatDay, isDay, toDay } from "./dates";
-import { formatCents, parseAmount } from "./money";
+import { formatCents, parseAmount, toAmount } from "./money";
 
 describe("parseAmount", () => {
   it.each([
@@ -17,6 +17,10 @@ describe("parseAmount", () => {
     expect(parseAmount(input)).toBeNull(),
   );
 });
+
+it.each([1, 50, 115, 1250, 101235, 99999999999])("fills in %d cents as an amount that reads back the same", (cents) =>
+  expect(parseAmount(toAmount(cents))).toBe(cents),
+);
 
 it("formats cents as dollars", () => expect(formatCents(101235)).toBe("$1,012.35"));
 

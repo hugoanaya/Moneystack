@@ -5,6 +5,11 @@ export function parseAmount(input: string): number | null {
   return Math.round(Number(text) * 100) || null;
 }
 
+/** The reverse of parseAmount, for filling in an amount field: 101235 becomes "1012.35". */
+export function toAmount(cents: number): string {
+  return (cents / 100).toFixed(2);
+}
+
 const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 
 export function formatCents(cents: number): string {

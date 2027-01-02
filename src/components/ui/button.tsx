@@ -10,6 +10,7 @@ const buttonVariants = cva(
         default: "min-h-12 bg-primary px-7 text-base font-semibold text-primary-foreground",
         outline:
           "border border-input bg-background aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background",
+        destructive: "min-h-12 bg-destructive px-7 text-base font-semibold text-primary-foreground",
         dashed: "border border-dashed border-muted-foreground font-semibold text-primary",
         link: "px-3 font-semibold text-primary",
         ghost: "px-1 font-normal text-muted-foreground",
